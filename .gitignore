@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+.env
+*.db
+*.db-journal
+state/
+artifacts/
+.pytest_cache/
+.mypy_cache/
+.DS_Store

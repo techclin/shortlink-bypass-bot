@@ -1,0 +1,17 @@
+[Unit]
+Description=© TECHCLIN Shortlink Bypass Telegram Bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=techclin-shortlink
+WorkingDirectory=/opt/techclin-shortlink-bypass-bot
+EnvironmentFile=/opt/techclin-shortlink-bypass-bot/.env
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/opt/techclin-shortlink-bypass-bot/.venv/bin/python /opt/techclin-shortlink-bypass-bot/bot.py
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
